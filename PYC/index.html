@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Caza del Fantasma Invisible 👻</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1>
+        Caza del Fantasma Invisible
+        <svg
+          class="title-icon"
+          xmlns="http://www.w3.org/2000/svg"
+          width="32"
+          height="32"
+          viewBox="0 0 24 24"
+        >
+          <path
+            fill="currentColor"
+            d="M12 2a9 9 0 0 0-9 9v11l3-3l3 3l3-3l3 3l3-3l3 3V11a9 9 0 0 0-9-9M9 8a2 2 0 0 1 2 2a2 2 0 0 1-2 2a2 2 0 0 1-2-2a2 2 0 0 1 2-2m6 0a2 2 0 0 1 2 2a2 2 0 0 1-2 2a2 2 0 0 1-2-2a2 2 0 0 1 2-2"
+          />
+        </svg>
+      </h1>
+
+      <div class="menu" id="menu">
+        <div class="feedback-selector">
+          <label>
+            <input type="radio" name="feedback" value="audio" checked />
+            <span class="label-text">Auditiva</span>
+            <svg
+              class="icon"
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+            >
+              <path
+                fill="currentColor"
+                d="M12 2a9 9 0 0 0-9 9v11l3-3l3 3l3-3l3 3l3-3l3 3V11a9 9 0 0 0-9-9M9 8a2 2 0 0 1 2 2a2 2 0 0 1-2 2a2 2 0 0 1-2-2a2 2 0 0 1 2-2m6 0a2 2 0 0 1 2 2a2 2 0 0 1-2 2a2 2 0 0 1-2-2a2 2 0 0 1 2-2"
+              />
+            </svg>
+          </label>
+          <label>
+            <input type="radio" name="feedback" value="vibration" />
+            <span class="label-text">Vibración</span>
+            <svg
+              class="icon"
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+            >
+              <path
+                fill="currentColor"
+                d="M12 8.5q.325 0 .538-.225t.212-.525q0-.325-.213-.537T12 7q-.3 0-.525.213t-.225.537q0 .3.225.525T12 8.5m-7.7 6.375q-.375-.65-.587-1.362T3.5 12t.213-1.513t.587-1.362l1.6 1.25q-.2.375-.3.775t-.1.85t.1.85t.3.775zm-2.75 2.15q-.725-1.1-1.138-2.362T0 12t.413-2.662T1.55 6.975l1.575 1.25Q2.6 9.05 2.3 10T2 12t.3 2.013t.825 1.787zM9 20q-.825 0-1.412-.587T7 18V6q0-.825.588-1.412T9 4h6q.825 0 1.413.588T17 6v12q0 .825-.587 1.413T15 20zm10.675-5.125l-1.6-1.25q.2-.375.313-.775T18.5 12t-.112-.85t-.313-.775l1.6-1.25q.375.65.6 1.363T20.5 12t-.225 1.513t-.6 1.362M22.45 17l-1.575-1.225Q21.4 14.95 21.7 14t.3-2t-.3-2.012t-.825-1.788l1.575-1.225q.725 1.075 1.138 2.338T24 11.975t-.413 2.663T22.45 17"
+              />
+            </svg>
+          </label>
+          <label>
+            <input type="radio" name="feedback" value="combined" />
+            <span class="label-text">Combinada</span>
+            <svg
+              class="icon"
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+            >
+              <path
+                fill="currentColor"
+                d="M12 2a9 9 0 0 0-9 9v11l3-3l3 3l3-3l3 3l3-3l3 3V11a9 9 0 0 0-9-9M9 8a2 2 0 0 1 2 2a2 2 0 0 1-2 2a2 2 0 0 1-2-2a2 2 0 0 1 2-2m6 0a2 2 0 0 1 2 2a2 2 0 0 1-2 2a2 2 0 0 1-2-2a2 2 0 0 1 2-2"
+              />
+            </svg>
+          </label>
+        </div>
+
+        <button class="start-btn" onclick="startGame()">Iniciar Juego</button>
+
+        <div class="instructions">
+          <p>
+            <svg
+              class="instruction-icon"
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+            >
+              <path
+                fill="currentColor"
+                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10s10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5l1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"
+              />
+            </svg>
+            Mueve el cursor dentro del área para encontrar al fantasma invisible
+          </p>
+          <p>
+            <svg
+              class="instruction-icon"
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+            >
+              <path
+                fill="currentColor"
+                d="M12 2a9 9 0 0 0-9 9v11l3-3l3 3l3-3l3 3l3-3l3 3V11a9 9 0 0 0-9-9M9 8a2 2 0 0 1 2 2a2 2 0 0 1-2 2a2 2 0 0 1-2-2a2 2 0 0 1 2-2m6 0a2 2 0 0 1 2 2a2 2 0 0 1-2 2a2 2 0 0 1-2-2a2 2 0 0 1 2-2"
+              />
+            </svg>
+            Escucha los pitidos que te guían hacia él
+          </p>
+          <p>
+            <svg
+              class="instruction-icon"
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+            >
+              <path
+                fill="currentColor"
+                d="M12 2a9 9 0 0 0-9 9v11l3-3l3 3l3-3l3 3l3-3l3 3V11a9 9 0 0 0-9-9M9 8a2 2 0 0 1 2 2a2 2 0 0 1-2 2a2 2 0 0 1-2-2a2 2 0 0 1 2-2m6 0a2 2 0 0 1 2 2a2 2 0 0 1-2 2a2 2 0 0 1-2-2a2 2 0 0 1 2-2"
+              />
+            </svg>
+            ¡Haz clic cuando lo encuentres!
+          </p>
+        </div>
+      </div>
+
+      <div class="game-area" id="gameArea" style="display: none">
+        <div class="ghost" id="ghost"></div>
+        <div class="proximity-indicator" id="proximityIndicator">
+          <div class="proximity-text" id="proximityText">
+            ¡Busca el fantasma!
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Overlay y mensaje de victoria -->
+    <div class="overlay" id="overlay"></div>
+    <div class="victory-message" id="victoryMessage">
+      <h2>¡Lo encontraste! 👻✨</h2>
+      <p id="timeDisplay">Tiempo: 0.00 segundos</p>
+      <button class="play-again-btn" onclick="playAgain()">
+        Jugar Otra Vez
+      </button>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
